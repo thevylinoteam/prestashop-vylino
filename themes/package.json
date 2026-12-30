@@ -12,7 +12,7 @@
     "author": "PrestaShop",
     "license": "OSL-3.0",
     "dependencies": {
-        "jquery": "^3.7.1",
+        "jquery": "^4.1.0",
         "jquery-migrate": "^3.5.2",
         "punycode": "^2.3.1",
         "@zxcvbn-ts/core": "^3.0.0",
@@ -21,7 +21,7 @@
     },
     "devDependencies": {
         "@babel/eslint-parser": "^7.25.1",
-        "esbuild-loader": "^4.2.2",
+        "esbuild-loader": "^4.5.0",
         "eslint": "^8.18.0",
         "eslint-config-airbnb-base": "^15.0.0",
         "eslint-import-resolver-webpack": "^0.13.9",
@@ -29,7 +29,7 @@
         "eslint-plugin-import": "^2.30.0",
         "mini-css-extract-plugin": "^2.9.1",
         "path": "^0.12.7",
-        "webpack": "^5.94.0",
+        "webpack": "^5.114.5",
         "webpack-cli": "^5.1.4"
     }
 }
